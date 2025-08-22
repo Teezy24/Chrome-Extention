@@ -1,0 +1,29 @@
+{
+  "name": "Print Extension",
+  "version": "1.0",
+  "description": "Sample printing extension",
+  "permissions": ["tabs", "nativeMessaging"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_icon": {
+      "16": "icons/ABS_white_bg.jpg",
+      "48": "icons/ABS_white_bg.jpg",
+      "128": "icons/ABS_white_bg.jpg"
+    }
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content_script.js"],
+      "run_at": "document_start"
+    }
+  ],
+  "icons": {
+    "16": "icons/ABS_white_bg.jpg",
+    "48": "icons/ABS_white_bg.jpg",
+    "128": "icons/ABS_white_bg.jpg"
+  },
+  "manifest_version": 3
+}

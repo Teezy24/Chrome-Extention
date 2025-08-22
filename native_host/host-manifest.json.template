@@ -1,0 +1,9 @@
+{
+  "name": "com.example.scanner",
+  "description": "Sample native messaging host for scanner integration",
+  "path": "C:\Users\monte\Documents\VS Code Projects\Chrome-Extention\native_host\host.exe",
+  "type": "stdio",
+  "allowed_extensions": [
+    "hpjkjemhjccdjgkccfafhcnekhabpolk"
+  ]
+}
